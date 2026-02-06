@@ -1,0 +1,115 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+li,
+ol {
+  list-style-type: none;
+}
+
+input[type="text"],
+button {
+  padding: 0.5rem;
+  border-radius: 0.125rem;
+  border: none;
+  &:focus {
+    outline: 3px solid rgba(117, 21, 21, 0.71);
+  }
+}
+#search-input {
+  width: 15rem;
+}
+/*
+#header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  background-color: #3d3d3d;
+  color: #ddd;
+  padding: 1rem;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+}
+
+
+#footer {
+  background-color: aquamarine;
+  padding: 1rem;
+  text-align: center;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+    >p {
+    margin: 0 auto;
+
+}
+
+#main-content{
+    margin: 5rem 0;
+    display: grid;
+    grid-template-columns: 1fr 5fr 1fr;
+}
+
+#left-navbar{
+    background-color: chartreuse;
+}
+
+#right-navbar{
+    background-color: coral;
+}
+*/
+
+/* using grid it would be easy */
+
+
+#parent {
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  height: 100vh;
+}
+
+#header {
+  background-color: #3d3d3d;
+  grid-column: 1/4;
+  display: flex;
+  padding: 1rem;
+  justify-content: center;
+  align-items: center;
+  color: rgb(53, 182, 57);
+}
+
+#header-title {
+  position: absolute;
+  left: 0;
+  margin-left: 2rem;
+}
+
+#footer {
+  background-color: aquamarine;
+  grid-column: 1/4;
+  padding: 1rem;
+  text-align: center;
+}
+
+#main-content{
+    display: grid;
+    grid-template-columns: 1fr 6fr 1fr;
+}
+
+#left-navbar{
+    background-color: coral;
+}
+
+#right-navbar{
+    background-color: chartreuse;
+}
+
+#home-page{
+    background-color: blueviolet;
+    color: #ddd;
+}

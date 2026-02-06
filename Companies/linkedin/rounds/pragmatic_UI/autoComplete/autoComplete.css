@@ -1,0 +1,50 @@
+
+#autocomplete{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+/* #autocomplete-container{
+    display: flex;
+    width: 50%;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem
+
+} */
+.autoComplete-box{
+    width: 50%;
+}
+#suggestion-list{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #ddd;
+    border-radius: 0.5rem;
+}
+.suggestion-item{
+    padding: 1rem;
+    border-bottom: 1px solid #ddd;
+}
+.suggestion-item:hover{
+   background-color: #ddd;
+}
+.active{
+   background-color: #ddd;
+}
+#search-input{
+    padding-inline: 2rem;
+    padding-block: 1rem;
+    width: 50%;
+}
+.autoComplete-box{
+    display: none;
+}
+.show{
+    display: block;
+}
+
+

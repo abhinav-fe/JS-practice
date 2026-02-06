@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./dropdown.css">
+  </head>
+  <body>
+    <main id="dropdown" class="dropdown">
+      <button
+        id="dropdown-trigger"
+        class="dropdown-trigger"
+        aria-expanded="false"
+        aria-haspopup="listbox"
+      >
+        select an option
+      </button>
+
+      <ul
+        role="listbox"
+        id="dropdown-option-container"
+        class="dropdown-option-container"
+      >
+        <li class="dropdown-option">Profile</li>
+        <li class="dropdown-option">Billing</li>
+        <li class="dropdown-option">Settings</li>
+        <li class="dropdown-option">Logout</li>
+      </ul>
+    </main>
+    <script src="./dropdown.js"></script>
+  </body>
+</html>

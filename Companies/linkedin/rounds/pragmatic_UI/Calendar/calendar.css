@@ -1,0 +1,35 @@
+.calendar-header{
+    padding-inline: 1rem;
+    padding-block: 2rem;
+    display: flex;
+    justify-content: space-between;
+}
+.selected-container{
+    display: flex;
+    gap: 1rem
+}
+
+.col-7-layout{
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    grid-gap: 1rem;
+    background-color: #ddd;
+}
+.today{
+    font-size: larger;
+    font-weight: bold;
+}
+.selected{
+    background-color: rgb(68, 68, 254);
+    color: #fff;
+}
+.day{
+    font-size: large;
+    height: 5rem;
+}
+
+#weekDays-container{
+    list-style: none;
+    margin-inline-start: 0;
+    padding-inline-start: 0;
+}

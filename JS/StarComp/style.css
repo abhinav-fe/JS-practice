@@ -1,0 +1,23 @@
+main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.star-container{
+    display: flex;
+    gap: 0.5rem;
+}
+
+.star{
+    font-size: 3rem;
+    color: #ddd;
+    &:hover{
+        cursor: pointer
+    }
+}
+
+.star-active{
+    color: #e6c408;
+}
+

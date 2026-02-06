@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="calendar.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <header class="calendar-header">
+      <section class="selected-container">
+        <h3 id="curr-month"></h3>
+        <h3 id="curr-year"></h3>
+      </section>
+      <section class="calendar_type-button-container">
+        <button>Day</button>
+        <button>Week</button>
+        <button>Month</button>
+        <button>Year</button>
+      </section>
+      <section class="action-container">
+        <button>search</button>
+        <button>add</button>
+      </section>
+    </header>
+    <main>
+      <ul class="col-7-layout" id="weekDays-container">
+        <li>Mon</li>
+        <li>Tue</li>
+        <li>Wed</li>
+        <li>Thu</li>
+        <li>Fri</li>
+        <li>Sat</li>
+        <li>Sun</li>
+      </ul>
+      <section class="col-7-layout" id="days-grid"></section>
+    </main>
+    <script src="./calendar.js"></script>
+  </body>
+</html>

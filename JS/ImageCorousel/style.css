@@ -1,0 +1,28 @@
+
+#image-contanier{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+
+    > button{
+        font-size: 2rem;
+        padding: 0.5rem 1rem;
+        &:hover{
+            cursor: pointer;
+        }
+    }
+}
+#current-Image{
+    height: 25rem;
+    width: 50rem;
+}
+#image-title{
+    height: 3rem;
+    background-color: red ;
+    /* transform: translateX(75%); */
+    /* transform: translateY(50%); */
+    /* margin: auto; */
+    /* align-self: center; */
+    text-align: center;
+}

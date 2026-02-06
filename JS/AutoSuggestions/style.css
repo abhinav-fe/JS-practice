@@ -1,0 +1,44 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+main {
+  width: 30rem;
+  margin: 1rem auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #ddd;
+  padding: 0.5rem;
+}
+
+#search {
+  margin: 0.5rem;
+  width: 90%;
+  padding: 0.5rem;
+  border: 2px solid #3d3d3d;
+  border-radius: 0.125rem;
+}
+
+#suggestion-list {
+  max-height: 10rem;
+  overflow-y: auto;
+  width: 90%;
+  display: none;
+}
+
+.list {
+  margin: 0;
+  background: #dec1c1;
+  list-style: none;
+  padding: 0.5rem;
+  .list-item{
+    margin: 0.25rem 0;
+    padding: 0.25rem;
+    width: 100%;
+    background-color: #c59a9a;
+  }
+}
+

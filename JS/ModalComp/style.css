@@ -1,0 +1,67 @@
+main {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+#open-modal{
+    padding: 0.5rem;
+    background-color: rgb(70, 88, 242);
+    border: none;
+    border-radius: 0.125rem;
+    font-size: 1.25rem;
+    color: #fff;
+    cursor: pointer;
+    &:hover{
+        background-color: rgb(29, 51, 247);
+    }
+}
+
+#modal {
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  top: 0;
+  left: 0;
+  background-color: #00000050;
+  width: 100%;
+  height: 100%;
+  display: none;
+}
+#modal.show{
+  display: flex;
+}
+#modal-container {
+  width: 60%;
+  background-color: antiquewhite;
+  padding: 1rem;
+  border-radius: 0.25rem;
+}
+#modal-heading {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+#close {
+  position: absolute;
+  right: 0;
+  top: 0;
+  font-weight: 800;
+  cursor: pointer;
+  border: none;
+  background-color: #3d3d3d;
+  color: #ddd;
+  border-radius: 0.125rem;
+  &:hover{
+
+  }
+}
+.no-scroll{
+  overflow: hidden;
+  height: 100%;
+}

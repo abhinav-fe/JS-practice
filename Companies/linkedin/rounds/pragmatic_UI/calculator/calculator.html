@@ -1,0 +1,116 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./calculator.css" />
+  </head>
+  <body>
+    <main id="calculator" class="calculator">
+      <section id="display">0</section>
+      <section id="buttons">
+        <div id="operands">
+          <div class="row">
+            <button data-action="operand" data-value="7">7</button>
+            <button data-action="operand" data-value="8">8</button>
+            <button data-action="operand" data-value="9">9</button>
+          </div>
+          <div class="row">
+            <button data-action="operand" data-value="4">4</button>
+            <button data-action="operand" data-value="5">5</button>
+            <button data-action="operand" data-value="6">6</button>
+          </div>
+          <div class="row">
+            <button data-action="operand" data-value="1">1</button>
+            <button data-action="operand" data-value="2">2</button>
+            <button data-action="operand" data-value="3">3</button>
+          </div>
+          <div class="row">
+            <button data-action="operand" data-value="0">0</button>
+            <button data-action="equal" data-value="equal">=</button>
+            <button data-action="clear" data-value="clear">C</button>
+          </div>
+        </div>
+        <div id="operators">
+          <button data-action="operator" data-value="add">+</button>
+          <button data-action="operator" data-value="sub">-</button>
+          <button data-action="operator" data-value="mul">*</button>
+          <button data-action="operator" data-value="div">/</button>
+        </div>
+      </section>
+    </main>
+    <script src="./calculator.js"></script>
+  </body>
+</html> -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Calculator</title>
+    <style>
+      body {
+        font-family: sans-serif;
+        display: flex;
+        justify-content: center;
+        margin-top: 50px;
+      }
+      .calculator {
+        width: 200px;
+      }
+      #display {
+        border: 1px solid #ccc;
+        padding: 10px;
+        text-align: right;
+        font-size: 20px;
+        margin-bottom: 10px;
+      }
+      .row {
+        display: flex;
+      }
+      button {
+        flex: 1;
+        padding: 10px;
+        font-size: 16px;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="calculator">
+      <div id="display">0</div>
+
+      <div class="row">
+        <button data-value="7">7</button>
+        <button data-value="8">8</button>
+        <button data-value="9">9</button>
+      </div>
+
+      <div class="row">
+        <button data-value="4">4</button>
+        <button data-value="5">5</button>
+        <button data-value="6">6</button>
+      </div>
+
+      <div class="row">
+        <button data-value="1">1</button>
+        <button data-value="2">2</button>
+        <button data-value="3">3</button>
+      </div>
+
+      <div class="row">
+        <button data-value="0">0</button>
+        <button data-action="operator">+</button>
+        <button data-action="equals">=</button>
+      </div>
+
+      <div class="row">
+        <button data-action="clear">C</button>
+      </div>
+    </div>
+
+    <script src="calculator.js"></script>
+  </body>
+</html>

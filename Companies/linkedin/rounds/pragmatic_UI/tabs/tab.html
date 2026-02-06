@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./tab.css">
+    <title>Document</title>
+  </head>
+  <body>
+    <div class="tabs">
+      <div role="tablist" class="tab-list" id="tablist">
+        <button role="tab" aria-selected="true">Profile</button>
+        <button role="tab" aria-selected="false">Settings</button>
+        <button role="tab" aria-selected="false">Billing</button>
+      </div>
+
+      <div class="tab-panels">
+        <section role="tabpanel">Profile content</section>
+        <section role="tabpanel" hidden>Settings content</section>
+        <section role="tabpanel" hidden>Billing content</section>
+      </div>
+    </div>
+    <script src="./tab.js"></script>
+  </body>
+</html>
